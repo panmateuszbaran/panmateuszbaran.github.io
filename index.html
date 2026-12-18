@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Last Outpost: a horde-survival action game for Android</title>
+<meta name="description" content="Last Outpost is a horde-survival action game for Android: one hero, weapons that fire by themselves, hundreds of the infected closing in. Thirty stages, ten heroes, fifteen weapons that evolve.">
+<meta property="og:title" content="Last Outpost">
+<meta property="og:description" content="Hold the line. A horde-survival action game for Android.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://panmateuszbaran.github.io/img/shot-horde.jpg">
+<link rel="icon" type="image/png" href="favicon.png">
+<style>
+@font-face { font-family: "Lilita One"; src: url("fonts/LilitaOne.ttf") format("truetype"); font-display: swap; }
+:root { --ink: #0a1128; --night: #101b3d; --sky: #a9d4ff; --gold: #ffd84a; --paper: #eef3ff; }
+* { box-sizing: border-box; }
+html { background: var(--ink); }
+body { margin: 0; color: var(--paper); font: 17px/1.55 system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+       background: radial-gradient(1100px 620px at 50% -80px, #2f62c4 0%, #18306e 42%, var(--night) 70%, var(--ink) 100%) no-repeat, var(--ink); }
+main { max-width: 1040px; margin: 0 auto; padding: 0 20px; }
+h1, h2, .pill, .shots figcaption { font-family: "Lilita One", "Arial Black", system-ui, sans-serif; font-weight: 400; letter-spacing: .02em; }
+.hero { text-align: center; padding: 56px 0 30px; }
+.hero img.logo { width: min(520px, 86%); height: auto; filter: drop-shadow(0 10px 0 rgba(10, 17, 40, .55)); }
+.hero h1 { font-size: clamp(30px, 6vw, 52px); line-height: 1.05; margin: 18px 0 10px; color: var(--gold); text-shadow: 0 4px 0 var(--ink); }
+.hero p { max-width: 640px; margin: 0 auto 22px; color: var(--sky); font-size: 19px; }
+.pill { display: inline-block; padding: 10px 22px 12px; border-radius: 999px; background: var(--gold); color: var(--ink); font-size: 20px;
+        box-shadow: 0 5px 0 #b98a12; }
+.shots { display: flex; gap: 22px; justify-content: center; padding: 34px 4px 10px; overflow-x: auto; scroll-snap-type: x mandatory; }
+.shots figure { margin: 0; flex: 0 0 auto; width: min(300px, 72vw); scroll-snap-align: center; text-align: center; }
+.shots img { display: block; width: 100%; height: auto; border-radius: 26px; border: 6px solid var(--ink); box-shadow: 0 0 0 3px #3d5fb8, 0 18px 40px rgba(0, 0, 0, .45); }
+.shots figcaption { margin-top: 14px; font-size: 19px; color: var(--paper); }
+h2 { font-size: 30px; text-align: center; margin: 56px 0 22px; color: var(--paper); text-shadow: 0 3px 0 var(--ink); }
+.inside { display: grid; grid-template-columns: repeat(auto-fit, minmax(270px, 1fr)); gap: 16px; padding: 0; margin: 0; list-style: none; }
+.inside li { background: rgba(16, 27, 61, .82); border: 3px solid #3d5fb8; border-radius: 20px; padding: 16px 20px 18px; }
+.inside b { display: block; font-family: "Lilita One", "Arial Black", system-ui, sans-serif; font-weight: 400; font-size: 21px; color: var(--gold); margin-bottom: 4px; }
+footer { margin-top: 64px; padding: 26px 20px 44px; text-align: center; color: #9fb0d8; font-size: 15px; border-top: 1px solid rgba(169, 212, 255, .18); }
+footer a { color: var(--sky); }
+footer p { margin: 6px 0; }
+@media (max-width: 720px) { .shots { justify-content: flex-start; } }
+</style>
+</head>
+<body>
+<main>
+  <section class="hero">
+    <img class="logo" src="img/logo.png" width="962" height="410" alt="Last Outpost">
+    <h1>Hold the line.</h1>
+    <p>A horde-survival action game for Android. One hero, weapons that fire by themselves, and hundreds of the infected closing in from every side.</p>
+    <span class="pill">Coming to Google Play</span>
+  </section>
+
+  <section class="shots" aria-label="Screenshots">
+    <figure><img src="img/shot-horde.jpg" width="720" height="1280" alt="The hero surrounded by a horde while an airstrike comes in"><figcaption>Hundreds at once</figcaption></figure>
+    <figure><img src="img/shot-menu.jpg" width="720" height="1280" loading="lazy" alt="The main menu: the Sergeant, the first stage, the game modes"><figcaption>Ten heroes to level</figcaption></figure>
+    <figure><img src="img/shot-fight.jpg" width="720" height="1280" loading="lazy" alt="A run in the Outskirts with evolved weapons"><figcaption>Weapons that evolve</figcaption></figure>
+  </section>
+
+  <h2>What is inside</h2>
+  <ul class="inside">
+    <li><b>A campaign of thirty stages</b>Six maps and nine kinds of goal: hold out, defend the beacon, escort the carrier, destroy the hives. Four difficulty tiers.</li>
+    <li><b>Fifteen weapons</b>They fire by themselves; you choose what to carry. Every weapon has an evolution waiting at its top level.</li>
+    <li><b>Ten heroes</b>Each with a weapon, a perk and an ultimate of their own, and thirty levels to grow through.</li>
+    <li><b>Six bosses</b>From the Titan to the Horde King.</li>
+    <li><b>More ways to play</b>A weekly gauntlet of thirty floors, a daily challenge and an eight-minute endless run.</li>
+    <li><b>Ads only if you choose</b>Free to play, with two optional purchases. An ad plays only when you tap a button that offers a reward for it.</li>
+  </ul>
+</main>
+<footer>
+  <p><a href="last-outpost/privacy-policy.html">Privacy policy</a></p>
+  <p>Made with FellowGodot, a fork of the Godot Engine. Font: Lilita One, under the <a href="fonts/OFL.txt">SIL Open Font License</a>.</p>
+</footer>
+</body>
+</html>
